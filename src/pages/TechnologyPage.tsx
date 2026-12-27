@@ -157,7 +157,7 @@ export function TechnologyPage() {
   return <main className="ventricura-public technology-page"><Seo title="Contactless rPPG technology | Ventricura" description="How Ventricura connects guided camera checks, rPPG signals, and clinician review in a telehealth workflow." path="/technology" />
     <PublicHeader />
     <section className="v12-technology-hero">
-      <div><p className="mono-kicker">VENTRICURA SIGNAL SYSTEM</p><h1>A clearer view,<br /><em>without another device.</em></h1><p>Ventricura connects a guided camera check, secure telehealth consultation, and clinician-facing signal context in one workflow.</p><div className="public-actions"><Link to="/demo" className="dark-action">Open live demo <ArrowRight size={17} /></Link><Link to="/clinician/sign-in" className="quiet-action">Clinician sign in</Link></div></div>
+      <div><p className="mono-kicker">VENTRICURA SIGNAL SYSTEM</p><h1>A clearer view,<br /><em>without another device.</em></h1><p>Ventricura connects a guided camera check, secure telehealth consultation, and clinician-facing signal context in one workflow.</p><div className="public-actions"><Link to="/clinician/sign-in" className="dark-action">Clinician sign in <ArrowRight size={17} /></Link></div></div>
       <aside className="v12-hero-visual" aria-label="Illustration of an optical signal"><div className="v12-hero-orbit" /><div className="v12-hero-orbit orbit-two" /><div className="v12-hero-capture"><span>CAPTURE</span><i /><b>OPTICAL<br />INPUT</b></div><svg viewBox="0 0 380 90" aria-hidden="true"><path d="M0 46h47l20-15 20 31 36-56 41 76 42-35 40 3 30-18 25 35 34-54 29 43 37-30h51" /></svg><small>CAMERA → SIGNAL → CLINICIAN</small></aside>
     </section>
     <SignalStory />
