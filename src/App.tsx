@@ -24,7 +24,6 @@ import { ClinicWebsitePage } from './pages/ClinicWebsitePage';
 
 // Code-split heavy routes (LiveKit WebRTC, camera processing, review engine)
 const ConsultationPage = lazyWithRetry(() => import('./pages/ConsultationPage').then((module) => ({ default: module.ConsultationPage })));
-const LiveDemoPage = lazyWithRetry(() => import('./pages/LiveDemoPage').then((module) => ({ default: module.LiveDemoPage })));
 const AdminCliniciansPage = lazyWithRetry(() => import('./pages/AdminCliniciansPage').then((module) => ({ default: module.AdminCliniciansPage })));
 const ConsultationReviewPage = lazyWithRetry(() => import('./pages/ConsultationReviewPage').then((module) => ({ default: module.ConsultationReviewPage })));
 
@@ -79,7 +78,7 @@ export default function App() {
     <Routes>
       <Route path="/" element={page(<LandingPage />)} />
       <Route path="/technology" element={page(<TechnologyPage />)} />
-      <Route path="/demo" element={page(<LiveDemoPage />)} />
+      <Route path="/demo" element={<Navigate to="/technology" replace />} />
       <Route path="/contact" element={page(<ContactPage />)} />
       <Route path="/clinicians" element={page(<CliniciansPage />)} />
       <Route path="/clinics" element={<Navigate to="/clinicians" replace />} />
