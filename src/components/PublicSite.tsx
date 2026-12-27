@@ -25,7 +25,6 @@ export function PublicHeader() {
       <nav className="desktop-public-nav" aria-label="Public navigation">
         <Link to="/technology">Technology</Link>
         <Link to="/clinicians">For clinicians</Link>
-        <Link to="/demo">Live demo</Link>
         <Link to="/contact">Contact</Link>
         <Link to="/clinician/sign-in" className="header-access">Clinician access <ArrowRight size={15} /></Link>
       </nav>
@@ -49,10 +48,6 @@ export function PublicHeader() {
               </Link>
               <Link to="/clinicians" onClick={() => setMobileMenuOpen(false)}>
                 <span>For clinicians</span>
-                <ArrowRight size={16} />
-              </Link>
-              <Link to="/demo" onClick={() => setMobileMenuOpen(false)}>
-                <span>Live demo</span>
                 <ArrowRight size={16} />
               </Link>
               <Link to="/contact" onClick={() => setMobileMenuOpen(false)}>

@@ -217,7 +217,7 @@ Plan: Continue current regimen. Follow up in 3 months.`;
         <p className="v6-kicker">Remote care should feel<br />enabling, not limiting.</p>
         <h1>PATIENT CARE,<br />WITHOUT THE<br /><em>EXTRA SYSTEMS.</em></h1>
         <p className="v6-intro">Ventricura is a clinician-led telehealth workspace for the parts of care that happen before, during and after a video call.</p>
-        <div className="v6-actions"><Link to="/contact">Talk to our team <ArrowRight size={17} /></Link><Link to="/demo">Open live demo <ArrowRight size={17} /></Link></div>
+        <div className="v6-actions"><Link to="/contact">Talk to our team <ArrowRight size={17} /></Link></div>
       </div>
       <aside className="v6-signal-module" aria-label="An illustrative live remote-care signal">
         <div className="v6-module-head"><span>CONSULTATION / LIVE</span><b>◉ ONLINE</b></div>
@@ -462,12 +462,6 @@ Plan: Continue current regimen. Follow up in 3 months.`}
         <div className="v6-surface-main"><div><small>PATIENT HISTORY</small><strong>Every appointment.<br />One continuous record.</strong></div><ul><li><span>APPOINTMENT</span><b>Booking & access</b></li><li><span>CONSULTATION</span><b>Notes & video session</b></li><li><span>REVIEW</span><b>Waveform & PDF export</b></li></ul></div>
         <Link to={clinicianSignedIn ? '/clinician' : '/clinician/sign-in'}>{clinicianSignedIn ? 'Open clinician workspace' : 'Explore clinician access'} <ArrowRight size={17} /></Link>
       </div>
-    </section>
-
-    <section className="v6-demo">
-      <h2>See contactless care<br /><em>in motion.</em></h2>
-      <p>Experience how browser-based optical capture measures vitals in real time—with zero external devices or downloads required.</p>
-      <Link to="/demo">Try the live demo <ArrowRight size={20} /></Link>
     </section>
 
     <section className="v6-close"><span>Ventricura is for practices ready to try a more connected way to consult remotely.</span><Link to="/contact">Start a clinic conversation <ArrowRight size={22} /></Link></section>
